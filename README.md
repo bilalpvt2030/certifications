@@ -4,11 +4,11 @@ BCA student at The ICFAI Foundation for Higher Education, Hyderabad. I build web
 
 This repo holds my certificates and what each one covers.
 
-## Certificate links
+## Certificate links (official verification)
 
-1. **Microsoft Azure Security Technologies (Gold) – Nasscom:** https://github.com/bilalpvt2030/certifications/blob/main/certificates/azure-security-technologies-nasscom.png
-2. **MongoDB Overview: Core Concepts and Architecture – MongoDB, Inc.:** https://github.com/bilalpvt2030/certifications/blob/main/certificates/mongodb-overview-core-concepts.png
-3. **JavaScript Internship – UVXYZ Labs:** https://github.com/bilalpvt2030/certifications/blob/main/certificates/uvxyz-javascript-internship.png
+1. **Microsoft Azure Security Technologies (Gold) – Nasscom FutureSkills Prime:** https://inspiration-fun-7467.my.salesforce-sites.com/CDACcertificatePage2?id=a02Vy00001ZTkUDIA1
+2. **MongoDB Overview: Core Concepts and Architecture – MongoDB, Inc. (Credly):** https://www.credly.com/badges/c11563f4-9ba9-4ebd-8ac0-252dd5932058
+3. **JavaScript Internship – UVXYZ Labs:** https://www.uvxyz.in/verify/certificate?id=js7935sa0gfy9gcm0qew1p7y9987j7fv&doc=internship_certificate_detailed
 
 | # | Certificate | Issued by | Date |
 |---|-------------|-----------|------|
@@ -20,12 +20,11 @@ This repo holds my certificates and what each one covers.
 
 ## 1. Microsoft Azure Security Technologies – Gold
 
-![Azure Security Technologies certificate](certificates/azure-security-technologies-nasscom.png)
-
 - **Issued by:** IT-ITeS Sector Skills Council, Nasscom (FutureSkills Prime)
 - **Certificate no.:** FSP/2026/11/10509650
 - **Date of issue:** 01 November 2026
 - **Grade:** Gold category (scored 70% or higher)
+- **Verify:** [Certificate verification page](https://inspiration-fun-7467.my.salesforce-sites.com/CDACcertificatePage2?id=a02Vy00001ZTkUDIA1)
 - Aligned to competency standards developed by IT-ITeS SSC Nasscom with industry and approved by the Government of India.
 
 **What I learnt**
@@ -40,8 +39,6 @@ I passed an assessment on securing workloads on Microsoft Azure. It covered:
 ---
 
 ## 2. MongoDB Overview: Core Concepts and Architecture
-
-![MongoDB Overview proof of completion](certificates/mongodb-overview-core-concepts.png)
 
 - **Issued by:** MongoDB, Inc. (MongoDB Skill badge)
 - **Completed on:** 25 August 2026
@@ -58,12 +55,11 @@ I passed an assessment on securing workloads on Microsoft Azure. It covered:
 
 ## 3. JavaScript Internship – UVXYZ Labs
 
-![UVXYZ internship certificate](certificates/uvxyz-javascript-internship.png)
-
 - **Organisation:** UVXYZ Labs Private Limited, Hyderabad
 - **Role:** Intern
 - **Duration:** 25 May 2026 – 10 July 2026
 - **Date of issue:** 21 July 2026
+- **Verify:** [Certificate verification page](https://www.uvxyz.in/verify/certificate?id=js7935sa0gfy9gcm0qew1p7y9987j7fv&doc=internship_certificate_detailed)
 
 **What I learnt and did**
 
